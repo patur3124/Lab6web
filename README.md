@@ -9,6 +9,9 @@
      menggunakan sistem text center 
 # 4. sidebar
 ![lyout4](https://github.com/user-attachments/assets/21d70fa3-bdc6-4327-9f00-3b7032547e2b)
-     untuk memunculkan
-# 5.
+     untuk memunculkan wighet healink
+# 5. boostrap 35
 ![lyout5](https://github.com/user-attachments/assets/c0f58362-5658-437e-b150-0d25c8003680)
+      form label : memberi stylink pada lebel
+      form control : untuk memberi stylink pada input
+      mb-3 : adalah untylity claas
